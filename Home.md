@@ -5,6 +5,7 @@ Task|Implementation
 Non-blocking concurrent pipeline | [Akka Streams](http://doc.akka.io/docs/akka/current/scala/stream/index.html)
 Distributed real-time data pipeline | [Reactive-Kafka](https://github.com/akka/reactive-kafka)
 Non-blocking RDBMS + Web Application Framework | [Play 2](https://www.playframework.com/) + [Slick](http://slick.lightbend.com/) + [MariaDB](https://mariadb.org/)
+Authentication + Authorization + User Managed Access for License Management | OpenID Connect; [Gluu Server](https://www.gluu.org/)
 Neural language processing | [Keras with Deeplearning4J](https://deeplearning4j.org/keras)
 Japanese speech recognition | [Julius](https://github.com/julius-speech/julius)
 English speech recognition | ?
