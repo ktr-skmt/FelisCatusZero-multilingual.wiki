@@ -3,7 +3,7 @@ TODO (tentative):
 Task|Implementation
 ---|---
 Non-blocking concurrent pipeline | [Akka Streams](http://doc.akka.io/docs/akka/current/scala/stream/index.html)
-Distributed real-time data pipeline | [Reactive-Kafka](https://github.com/akka/reactive-kafka)
+Distributed real-time CAS pipeline | [Reactive-Kafka](https://github.com/akka/reactive-kafka)
 Non-blocking RDBMS<br>+ Web Application Framework | [Play 2](https://www.playframework.com/) + [Slick](http://slick.lightbend.com/) + [MariaDB](https://mariadb.org/)
 License Management (<br>Authentication<br>+ Authorization<br>+ User Managed Access)  | OpenID Connect; [Gluu Server](https://www.gluu.org/)
 Neural language processing | [Keras with Deeplearning4J](https://deeplearning4j.org/keras)
